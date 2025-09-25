@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+openai
+duckdb
+pydantic
+pandas
+matplotlib
+python-multipart
